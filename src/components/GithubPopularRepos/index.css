@@ -1,0 +1,44 @@
+/* Write your CSS here */
+.app-container {
+  background-color: #f8f8ff;
+  min-height: 100vh;
+  padding: 20px;
+  font-family: 'Roboto';
+}
+
+.title {
+  text-align: center;
+  color: #0f172a;
+  font-family: 'Lobster';
+  margin-bottom: 20px;
+}
+
+.filters-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  list-style-type: none;
+  padding: 0;
+}
+
+.loader-container,
+.failure-view-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 60vh;
+}
+
+.failure-image {
+  width: 250px;
+}
+
+.repos-list {
+  list-style-type: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  padding: 0;
+}

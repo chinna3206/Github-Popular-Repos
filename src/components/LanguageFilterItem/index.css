@@ -1,0 +1,19 @@
+/* Write your CSS here */
+.language-item {
+  margin: 10px;
+}
+
+.language-button {
+  border: none;
+  background-color: transparent;
+  font-size: 16px;
+  cursor: pointer;
+  color: #0f172a;
+  padding: 8px 16px;
+  border-radius: 8px;
+}
+
+.active-btn {
+  background-color: #0284c7;
+  color: #ffffff;
+}
